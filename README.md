@@ -40,7 +40,7 @@ $env:COPPELIASIM_ROOT = 'C:\Program Files\CoppeliaRobotics\CoppeliaSimEdu'
 
 重建脚本从本地模型库和仓库中的房间网格生成 `indoor/IndoorStereo.ttt`，不会覆盖已有场景。若模拟器提示找不到 Python，在 CoppeliaSim 用户设置中把 defaultInterpreters.python 指向虚拟环境的 python.exe。
 
-将可信来源的 [Ultralytics 分割权重](https://docs.ultralytics.com/tasks/segment/) 放到 `indoor/models/yolo26n-seg.pt`。本次实验文件的 SHA-256 为 `361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f`。权重、二进制场景和本地密钥均不在 Git 中。
+从 Ultralytics 官方发布页[下载 yolo26n-seg.pt](https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt)，将文件放到 `indoor/models/yolo26n-seg.pt`。本次实验文件的 SHA-256 为 `361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f`。权重、二进制场景和本地密钥均不在 Git 中。
 
 ```powershell
 # 离线定位，或运行一次双目抓取
@@ -82,4 +82,4 @@ $env:COPPELIASIM_ROOT = 'C:\Program Files\CoppeliaRobotics\CoppeliaSimEdu'
 
 ## 发布说明
 
-本仓库未指定开源许可证。发布前请确认代码、数据和预览图的授权范围，另行选择许可证。第三方软件和权重按各自的许可使用。不要提交 API 密钥、私人运行记录或虚拟环境。
+这是我的个人研究项目，记录我在双目视觉、主动感知和机械臂抓取方面的仿真实验。公开代码和实验数据是为了方便学习与交流，欢迎通过 Issues 分享复现结果或提出建议。
