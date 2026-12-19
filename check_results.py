@@ -1,10 +1,12 @@
 """Audit published paired trials with the Python standard library."""
+import sys
 import csv
 import json
 from pathlib import Path
 from statistics import mean
 from collections import Counter
 
+sys.stdout.reconfigure(encoding='utf-8')
 root = Path(__file__).resolve().parent / 'results'
 def rows(name):
     with (root / name).open(encoding='utf-8-sig', newline='') as f:
