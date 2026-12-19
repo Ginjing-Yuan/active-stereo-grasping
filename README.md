@@ -80,6 +80,3 @@ $env:COPPELIASIM_ROOT = 'C:\Program Files\CoppeliaRobotics\CoppeliaSimEdu'
 - [机械控制](indoor/bench_motion.py) 使用数值逆运动学和带托边的夹爪。苹果位姿真值仅用于摆位和事后评估。
 - [Blender 脚本](indoor/studio.py) 可在场景重建生成 robot.json 后用 Blender 4.4 重新渲染。重建器读取已压缩的 meshes.json.gz。
 
-## 发布说明
-
-这是我的个人研究项目，记录我在双目视觉、主动感知和机械臂抓取方面的仿真实验。公开代码和实验数据是为了方便学习与交流，欢迎通过 Issues 分享复现结果或提出建议。
